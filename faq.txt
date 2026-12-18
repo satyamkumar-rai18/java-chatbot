@@ -1,0 +1,58 @@
+# SmartAssist training data. Format:  question | answer
+# Add several phrasings of the same question to make the bot smarter.
+# Use \n inside an answer for a line break.
+
+# ---- Support hours & contact ----
+what are your working hours | Our support team is available Monday to Saturday, 9 AM - 6 PM IST.
+when are you open | Our support team is available Monday to Saturday, 9 AM - 6 PM IST.
+what are your support timings | Our support team is available Monday to Saturday, 9 AM - 6 PM IST.
+how can I contact customer support | You can reach us at support@shopeasy.example or call 1800-123-4567 (toll free).
+what is your phone number | You can reach us at support@shopeasy.example or call 1800-123-4567 (toll free).
+how do I talk to a human agent | You can reach us at support@shopeasy.example or call 1800-123-4567 (toll free).
+
+# ---- Orders ----
+how do I place an order | Browse products, click "Add to Cart", then "Checkout" and confirm your address and payment method.
+how can I buy a product | Browse products, click "Add to Cart", then "Checkout" and confirm your address and payment method.
+how do I track my order | Open "My Orders" in your account and click "Track". You also get a tracking link by email and SMS.
+where is my order | Open "My Orders" in your account and click "Track". You also get a tracking link by email and SMS.
+how can I cancel my order | Go to "My Orders", select the order and click "Cancel". Orders can be cancelled before they are shipped.
+can I change my delivery address | You can change the address from "My Orders" until the order is shipped. After that, please contact support.
+
+# ---- Shipping ----
+how long does delivery take | Standard delivery takes 3-7 working days. Express delivery takes 1-2 working days.
+when will my order arrive | Standard delivery takes 3-7 working days. Express delivery takes 1-2 working days.
+how much is the shipping charge | Shipping is free on orders above Rs. 499. Below that, a flat fee of Rs. 49 applies.
+do you ship internationally | Yes, we ship to over 20 countries. International delivery takes 7-14 working days.
+
+# ---- Returns & refunds ----
+what is your return policy | You can return most items within 30 days of delivery if they are unused and in original packaging.
+how do I return a product | Go to "My Orders", choose the item and click "Return". A courier will pick it up from your address.
+how do I get a refund | Refunds are processed within 5-7 working days after we receive the returned item, to your original payment method.
+I want my money back | Refunds are processed within 5-7 working days after we receive the returned item, to your original payment method.
+how long does a refund take | Refunds are processed within 5-7 working days after we receive the returned item, to your original payment method.
+can I exchange an item | Yes, you can exchange items within 30 days. Choose "Exchange" instead of "Return" in "My Orders".
+
+# ---- Payments ----
+what payment methods do you accept | We accept credit/debit cards, UPI, net banking, wallets and Cash on Delivery.
+how do I pay for my order | We accept credit/debit cards, UPI, net banking, wallets and Cash on Delivery.
+can I pay with UPI or a card | We accept credit/debit cards, UPI, net banking, wallets and Cash on Delivery.
+do you accept credit card or net banking | We accept credit/debit cards, UPI, net banking, wallets and Cash on Delivery.
+can I pay cash on delivery | Yes, Cash on Delivery is available for orders up to Rs. 10,000.
+is online payment safe | Yes. All payments are encrypted with SSL and processed by PCI-DSS certified gateways.
+my payment failed what should I do | If money was deducted, it is automatically refunded within 3-5 working days. You can also retry with another method.
+
+# ---- Account ----
+how do I create an account | Click "Sign Up", enter your name, email and a password, then verify the OTP sent to your email.
+how do I reset my password | Click "Forgot Password" on the login page and follow the link sent to your registered email.
+I forgot my password | Click "Forgot Password" on the login page and follow the link sent to your registered email.
+I cannot login to my account | Check your email and password, or use "Forgot Password". If the problem continues, contact support.
+how do I delete my account | Go to Settings > Privacy > Delete Account. Your data is removed within 30 days.
+
+# ---- Offers ----
+do you have any discounts | Yes! Subscribe to our newsletter for 10% off your first order, and check the "Offers" page for current deals.
+how do I use a coupon code | Enter the code in the "Apply Coupon" box on the cart page before checkout.
+do you have a loyalty program | Yes, ShopEasy Rewards: earn 1 point per Rs. 100 spent and redeem points on future orders.
+
+# ---- About ----
+what is ShopEasy | ShopEasy is an online store for electronics, fashion and home products with fast delivery and easy returns.
+where is your office located | Our head office is in Noida, Uttar Pradesh, India.
